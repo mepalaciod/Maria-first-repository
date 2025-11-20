@@ -1,0 +1,6 @@
+[user]
+        email = mepalaciod@gmail.com
+        name = mepalaciod
+
+
+
